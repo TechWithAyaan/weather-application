@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Application</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="weather-head"><h1 class="head-text">Weather Dashboard</h1></div>
+<div class="main-div">
+    <div class="left">
+        <h1 class="city-name-text">Enter Your City Name</h1>
+        <input type="text" placeholder="E.G,Karachi,Lahore,Quetta" class="city-input" id="city">
+        <button class="search-btn" onclick=" getWeather()">Search</button>
+    </div>
+    <div class="right">
+        <div class="right-div">
+            <div class="left-side">
+                <h1 id="city-name" class="same"></h1>
+                <h3 id="temperature" class="same"></h3>
+                <h3 id="wind-speed" class="same"></h3>
+                <h3 id="direction" class="same"></h3>
+            </div>
+            <div class="right-side">
+                <img src="img/1.png" alt="" width="500px" height="300px">
+            </div>
+        </div>
+    </div>
+</div>
+
+    <script src="app.js"></script>
+</body>
+</html>
